@@ -1,0 +1,1 @@
+import"./_virtual_client-manifest.DOpClMT4.js";function e({clientId:e,currency:t,mode:n,rules:r,enableCheckout:i,enableWhatsApp:a,whatsappPhone:o,whatsappGreeting:s,submitLabel:c,requireAddressOnDelivery:l}){return null}export{e as default};
